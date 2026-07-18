@@ -1,178 +1,145 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GT Electric EV Ka Doctor</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GT Electric EV Ka Doctor</title>
 
-        body {
-            background: #f5f7fa;
-            color: #333;
-        }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
 
-        header {
-            background: linear-gradient(135deg, #0d47a1, #00c853);
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-        }
+body{
+    background:#f5f7fa;
+}
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+header{
+    background:linear-gradient(135deg,#0d47a1,#00c853);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
 
-        header p {
-            font-size: 18px;
-            margin-bottom: 20px;
-            opacity: 0.9;
-        }
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
 
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background: white;
-            color: #0d47a1;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-        }
+header p{
+    font-size:22px;
+    margin-bottom:20px;
+}
 
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: auto;
-        }
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:white;
+    color:#0d47a1;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
 
-        section {
-            padding: 40px 0;
-        }
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
 
-        .title {
-            text-align: center;
-            margin-bottom: 30px;
-            color: #0d47a1;
-            font-size: 28px;
-            font-weight: bold;
-        }
+section{
+    padding:70px 0;
+}
 
-        .about {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-            align-items: center;
-            text-align: center;
-        }
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0d47a1;
+    font-size:35px;
+}
 
-        .about img {
-            width: 100%;
-            max-width: 400px;
-            border-radius: 15px;
-        }
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
 
-        .about-text h3 {
-            color: #0d47a1;
-            font-size: 22px;
-            margin-bottom: 10px;
-        }
+.about img{
+    width:100%;
+    max-width:500px;
+    border-radius:15px;
+}
 
-        .about-text p {
-            font-size: 16px;
-            color: #555;
-            line-height: 1.5;
-        }
+.about-text{
+    flex:1;
+}
 
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
 
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-            border: 1px solid #eef2f5;
-        }
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
 
-        .card h3 {
-            color: #0d47a1;
-            margin-bottom: 10px;
-            font-size: 18px;
-        }
+.card h3{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
 
-        .card p {
-            color: #666;
-            font-size: 14px;
-        }
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
 
-        .gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 15px;
-        }
+.gallery img{
+    width:100%;
+    border-radius:15px;
+}
 
-        .gallery img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 15px;
-        }
+.contact{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
 
-        .contact {
-            background: #0d47a1;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-            border-radius: 15px;
-            margin-top: 20px;
-        }
+.contact h2{
+    margin-bottom:20px;
+}
 
-        .contact h2 {
-            margin-bottom: 15px;
-            font-size: 24px;
-        }
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
 
-        .contact p {
-            font-size: 16px;
-            margin-bottom: 10px;
-        }
-
-        footer {
-            background: #111;
-            color: #888;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-            padding-bottom: 80px;
-        }
-
-        .whatsapp {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background: #25D366;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: bold;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-            z-index: 1000;
-        }
-    </style>
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
 </head>
+
 <body>
 
 <header>
@@ -181,85 +148,104 @@
     <a href="#contact" class="btn">Call Now</a>
 </header>
 
-<main class="container">
+<section class="container">
+    <h2 class="title">About GT Electric</h2>
 
-    <section id="about">
-        <h2 class="title">About GT Electric</h2>
-        <div class="about">
-            <img src="shop.jpg" alt="GT Electric Shop">
-            <div class="about-text">
-                <h3>GT Electric Electronic Scooter</h3>
-                <p>
-                    GT Electric Auto Parts & Service Center mein Electric Scooter,
-                    E-Rickshaw aur EV Parts ki Repair aur Sales ki suvidha uplabdh hai.
-                    Hamare yahan Lithium Battery, Charger, Motor, Controller aur
-                    sabhi EV Parts milte hain.
-                </p>
-            </div>
+    <div class="about">
+        <img src="shop.jpg" alt="GT Electric Shop">
+
+        <div class="about-text">
+            <h3>GT Electric Electronic Scooter</h3>
+            <br>
+            <p>
+            GT Electric Auto Parts & Service Center mein Electric Scooter,
+            E-Rickshaw aur EV Parts ki Repair aur Sales ki suvidha uplabdh hai.
+            Hamare yahan Lithium Battery, Charger, Motor, Controller aur
+            sabhi EV Parts milte hain.
+            </p>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section id="services">
-        <h2 class="title">Hamari Services</h2>
-        <div class="services">
-            <div class="card">
-                <h3>EV Scooter Repair</h3>
-                <p>Electric scooter ki complete repairing.</p>
-            </div>
-            <div class="card">
-                <h3>Battery Repair</h3>
-                <p>Lithium battery testing aur repairing.</p>
-            </div>
-            <div class="card">
-                <h3>Motor Repair</h3>
-                <p>BLDC motor repair aur replacement.</p>
-            </div>
-            <div class="card">
-                <h3>Controller Repair</h3>
-                <p>Controller aur wiring solution.</p>
-            </div>
-            <div class="card">
-                <h3>Charger Repair</h3>
-                <p>Fast charger repair service.</p>
-            </div>
-            <div class="card">
-                <h3>Ola Electric Repair</h3>
-                <p>Ola S1, S1 Pro aur anya Ola scooters ki repairing.</p>
-            </div>
-            <div class="card">
-                <h3>Ola Parts Available</h3>
-                <p>Ola ke charger, brake parts, body parts, wiring aur anya spare parts uplabdh.</p>
-            </div>
-            <div class="card">
-                <h3>EV Spare Parts</h3>
-                <p>A to Z electric vehicle parts available.</p>
-            </div>
+<section class="container">
+    <h2 class="title">Hamari Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>EV Scooter Repair</h3>
+            <img src="evscooty-repair.jpg" alt="EV scooter repair">
+            <p>Electric scooter ki complete repairing.</p>
         </div>
-    </section>
 
-    <section id="gallery">
-        <h2 class="title">Gallery</h2>
-        <div class="gallery">
-            <img src="gallery1.jpg" alt="Gallery 1">
-            <img src="gallery2.jpg" alt="Gallery 2">
-            <img src="gallery3.jpg" alt="Gallery 3">
+        <div class="card">
+            <img src="battery-repair.jpg" alt="Lithium battery">
+            <h3>Lithium Battery Repair and replacement</h3>
+            <p>Lithium battery testing repairing aur replacement.</p>
         </div>
-    </section>
 
-    <section class="contact" id="contact">
-        <h2>Contact Us</h2>
-        <p><strong>📞 Mobile:</strong> 9589609766</p>
-        <p>📍 Purana Railway Fatak, Bridge ke Neeche, Seedi ke Paas, B.G. Road, Guna</p>
-    </section>
+        <div class="card">
+    <img src="motor-repair.jpg" alt="Motor Repair">
+    <h3>Motor Repair and new moter available</h3>
+    <p>High-quality BLDC motor repair aur replacement center.</p>
+        </div>
 
-</main>
+        <div class="card">
+    <img src="controller-repair.jpg" alt="Controller Repair">
+    <h3>Controller </h3>
+    <p>controller sabse jyada power controller available hai.</p>
+        </div>
+
+        <div class="card">
+    <img src="charger-repair.jpg" alt="Charger Repair">
+    <h3>Charger </h3>
+    <p>Sabhi prakar ke new EV fast charger ki uplabdh hai .</p>
+        </div>
+        
+        <div class="card">
+            <img src="e-rickshaw.jpg" alt="e rickshaw">
+            <h3>e rickshaw ki repairing </h3>
+            <p>A to Z electric rickshaw service and parts available.</p>
+        </div>
+
+        <div class="card">
+            <img src="a to z.jpg" alt="EV spare parts">
+            <h3>EV Spare Parts</h3>
+            <p>A to Z electric vehicle parts available.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="title">Gallery</h2>
+
+    <div class="gallery">
+        <img src="gallery1.jpg" alt="">
+        <img src="gallery2.jpg" alt="">
+        <img src="gallery3.jpg" alt="">
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p><strong>📞 Mobile:</strong> 9589609766</p>
+    <br>
+
+    <p>
+    📍 Purana Railway Fatak, Bridge ke Neeche,<br>
+    Seedi ke Paas, B.G. Road, Guna
+    </p>
+</section>
 
 <footer>
     © 2026 GT Electric EV Ka Doctor | All Rights Reserved
 </footer>
 
-<a class="whatsapp" href="https://wa.me/919589609766" target="_blank">
-    WhatsApp
+<a class="whatsapp"
+href="https://wa.me/919589609766">
+WhatsApp
 </a>
 
 </body>
